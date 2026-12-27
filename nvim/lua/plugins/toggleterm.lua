@@ -6,28 +6,8 @@ return {
 			"ToggleTerm",
 		},
 		keys = {
-			{
-				"<leader>tt",
-				function()
-					local codecompanion_is_visible = false
-
-					for _, win_id in ipairs(vim.api.nvim_list_wins()) do
-						local buf_id = vim.api.nvim_win_get_buf(win_id)
-						local buf_name = vim.api.nvim_buf_get_name(buf_id)
-						if string.find(buf_name, "CodeCompanion", 1, true) then
-							codecompanion_is_visible = true
-							break
-						end
-					end
-
-					if codecompanion_is_visible then
-						vim.cmd("ToggleTerm direction=horizontal size=10")
-					else
-						vim.cmd("ToggleTerm direction=vertical size=45")
-					end
-				end,
-				desc = "Toggle Terminal (smart)",
-			},
+            {"<leader>tt", "<cmd>ToggleTerm size=40 direction=vertical<CR>"},
+            {"<leader>tf", "<cmd>ToggleTerm size-10 direction=horizontal<CR>"}
 		},
 
 		config = function()

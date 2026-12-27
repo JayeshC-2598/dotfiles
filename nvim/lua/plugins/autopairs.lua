@@ -19,26 +19,4 @@ return {
 			})
 		end,
 	},
-	-- {
-	-- 	"windwp/nvim-ts-autotag",
-	-- 	dependencies = { "nvim-treesitter/nvim-treesitter" }, -- Ensure Treesitter is installed
-	-- 	config = function()
-	-- 		require("nvim-treesitter.configs").setup({
-	-- 			autotag = {
-	-- 				enable = true, -- Enable autotagging
-	-- 				filetypes = {
-	-- 					"html",
-	-- 					"xml",
-	-- 					"javascript",
-	-- 					"typescript",
-	-- 					"javascriptreact",
-	-- 					"typescriptreact",
-	-- 					"svelte",
-	-- 					"vue",
-	-- 					"tsx",
-	-- 				},
-	-- 			},
-	-- 		})
-	-- 	end,
-	-- },
 }

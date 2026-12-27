@@ -17,7 +17,7 @@ return {
 				"vimdoc",
 				"python",
 				"bash",
-				"tmux",
+				-- "tmux",
 				"markdown",
 			})
 
@@ -28,7 +28,7 @@ return {
 					"python",
 					"lua",
 					"sh",
-					"tmux",
+					-- "tmux",
 					"markdown",
 				},
 				callback = function()

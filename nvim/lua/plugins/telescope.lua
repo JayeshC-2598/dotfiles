@@ -28,7 +28,7 @@ return {
 		"nvim-telescope/telescope-file-browser.nvim",
 
 		keys = {
-			{ "<C-n>", "<cmd>Telescope file_browser hidden=true no_ignore=true<CR>" },
+			{ "<leader>tn", "<cmd>Telescope file_browser hidden=true no_ignore=true<CR>" },
 		},
 
 		config = function()
