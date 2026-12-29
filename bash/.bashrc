@@ -3,6 +3,7 @@
 # for examples
 
 eval "$(starship init bash)"
+eval "$(zoxide init bash)"
 
 # If not running interactively, don't do anything
 case $- in
@@ -95,24 +96,28 @@ export GTK_THEME=Yaru-blue-dark
 # alias la='ls -A'
 # alias l='ls -CF'
 
-alias ls='exa --icons --color=always --group-directories-first'
-alias ll='exa -aglF --icons --color=always --group-directories-first'
-alias la='exa -a --icons --color=always --group-directories-first'
-alias l='exa -F --icons --color=always --group-directories-first'
-alias l.='exa -a | egrep "^\."'
+alias ls='eza --icons --color=always --group-directories-first'
+alias ll='eza -aglF --icons --color=always --group-directories-first'
+alias la='eza -a --icons --color=always --group-directories-first'
+alias l='eza -F --icons --color=always --group-directories-first'
+alias l.='eza -a | egrep "^\."'
+alias tree='eza --tree --icons'
 
-alias fsb='~/scripts/fsb.sh'
-alias fshow='~/scripts/fshow.sh'
-alias nscratch='~/scripts/nscratch.sh'
-alias searchpad='~/scripts/searchpad.sh'
-alias upgrade='~/scripts/upgrade.sh'
+# alias fsb='~/scripts/fsb.sh'
+# alias fshow='~/scripts/fshow.sh'
+# alias nscratch='~/scripts/nscratch.sh'
+# alias searchpad='~/scripts/searchpad.sh'
+# alias upgrade='~/scripts/upgrade.sh'
 # alias monset='~/scripts/monitor_control/main.sh'
+
 alias g='git'
 alias gaa='git add .'
 alias gs='git status'
 alias gl='git log'
 alias gd='git diff'
 alias ..='cd ..'
+alias upgrade='sudo dnf update && sudo dnf upgrade'
+alias lg='lazygit'
 
 # Add an "alert" alias for long running commands.  Use like so:
 #   sleep 10; alert
@@ -137,8 +142,6 @@ if ! shopt -oq posix; then
     . /etc/bash_completion
   fi
 fi
-
-[[ -s /home/jayeshc/.autojump/etc/profile.d/autojump.sh ]] && source /home/jayeshc/.autojump/etc/profile.d/autojump.sh
 
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
@@ -182,7 +185,7 @@ export FZF_DEFAULT_OPTS="--height=40% --min-height=1 --layout=reverse --color=fg
 
 export PATH="$HOME/.local/bin:$PATH"
 
-. $HOME/.cargo/env
-source ~/.bash_completion/alacritty
-export JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64
-export PATH=$JAVA_HOME/bin:$PATH
+# . $HOME/.cargo/env
+# source ~/.bash_completion/alacritty
+# export JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64
+# export PATH=$JAVA_HOME/bin:$PATH
