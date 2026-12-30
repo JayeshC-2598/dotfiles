@@ -9,7 +9,7 @@ return {
 
 		hooks.register(hooks.type.HIGHLIGHT_SETUP, function()
 			vim.api.nvim_set_hl(0, "IblIndent", { fg = "#2e3440" })
-			vim.api.nvim_set_hl(0, "IblScope", { fg = "#2e3440" })
+			vim.api.nvim_set_hl(0, "IblScope", { fg = "#4c566a" })
 		end)
 
 		require("ibl").setup({
