@@ -23,19 +23,6 @@ return {
 			})
 		end,
 	},
-
-	{
-		"nvim-telescope/telescope-file-browser.nvim",
-
-		keys = {
-			{ "<leader>tn", "<cmd>Telescope file_browser hidden=true no_ignore=true<CR>" },
-		},
-
-		config = function()
-			require("telescope").load_extension("file_browser")
-		end,
-	},
-
 	-- {
 	-- 	"nvim-telescope/telescope-ui-select.nvim",
 	-- 	config = function()
